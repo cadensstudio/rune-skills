@@ -1,0 +1,134 @@
+{
+  "company": {
+    "name": "Acme Corp",
+    "industry": "Professional Services",
+    "size": "50-100 employees",
+    "website": "https://acmecorp.com"
+  },
+  "assessment": {
+    "date": "April 8, 2026",
+    "assessor": "Jane Smith, Senior Consultant",
+    "preparedFor": "John Doe, CEO"
+  },
+  "executiveSummary": {
+    "headline": "Strong Organizational Foundation with Untapped Marketing Potential",
+    "body": [
+      "Acme Corp demonstrates a solid organizational foundation with clear leadership and well-defined roles. The systems infrastructure is modern and scalable, providing a strong base for growth.",
+      "However, significant opportunities exist in marketing strategy and operational efficiency. Addressing the gaps identified in this assessment will position Acme Corp for accelerated growth in the coming quarters."
+    ],
+    "overallAssessment": [
+      { "pillar": "Organization", "rating": "Strong" },
+      { "pillar": "Marketing", "rating": "Needs Attention" },
+      { "pillar": "Systems", "rating": "Strong" },
+      { "pillar": "Operations", "rating": "Moderate" }
+    ]
+  },
+  "pillars": [
+    {
+      "name": "Organization",
+      "currentState": [
+        "Acme Corp has a well-established leadership team with clear reporting structures. The company culture emphasizes transparency and collaboration, which has contributed to strong employee retention.",
+        "However, rapid growth has outpaced the formalization of some key processes, particularly in onboarding and professional development."
+      ],
+      "findings": [
+        { "type": "strength", "lead": "Executive alignment is exceptional.", "detail": "Leadership team meets weekly and maintains a shared strategic vision with documented quarterly objectives." },
+        { "type": "strength", "lead": "Employee retention rate of 92%.", "detail": "Well above industry average of 78%, indicating strong cultural foundation and employee satisfaction." },
+        { "type": "gap", "lead": "No formal onboarding program exists.", "detail": "New hires report inconsistent first-week experiences, leading to longer ramp-up times and early disengagement risk." },
+        { "type": "opportunity", "lead": "Leadership development pipeline is untapped.", "detail": "Mid-level managers show strong potential but lack structured growth paths, creating succession planning risk." }
+      ],
+      "recommendations": [
+        { "priority": "high", "title": "Implement structured onboarding program", "description": "Design a 90-day onboarding journey with clear milestones, buddy assignments, and feedback checkpoints.", "timeline": "Q2 2026" },
+        { "priority": "medium", "title": "Launch leadership development track", "description": "Create a quarterly leadership workshop series for mid-level managers covering strategic thinking, delegation, and team development.", "timeline": "Q3 2026" }
+      ],
+      "rating": "Strong"
+    },
+    {
+      "name": "Marketing",
+      "currentState": [
+        "Marketing efforts are largely reactive and lack a cohesive strategy. The brand has strong recognition locally but minimal digital presence.",
+        "Content creation is sporadic and there is no documented content calendar or lead generation funnel."
+      ],
+      "findings": [
+        { "type": "strength", "lead": "Strong local brand recognition.", "detail": "Community involvement and word-of-mouth referrals drive consistent inbound inquiries." },
+        { "type": "gap", "lead": "No digital marketing strategy.", "detail": "Website is outdated, no active social media management, and zero investment in paid digital channels." },
+        { "type": "gap", "lead": "No lead tracking or attribution.", "detail": "Unable to measure marketing ROI or identify which channels drive qualified leads." },
+        { "type": "opportunity", "lead": "Competitor digital presence is weak.", "detail": "Market analysis shows top 5 competitors have minimal SEO investment, creating a first-mover advantage window." }
+      ],
+      "recommendations": [
+        { "priority": "high", "title": "Develop comprehensive digital marketing strategy", "description": "Create a 12-month digital roadmap covering website redesign, SEO, content marketing, and paid acquisition channels.", "timeline": "Q2 2026" },
+        { "priority": "high", "title": "Implement CRM and lead tracking", "description": "Deploy a CRM system with marketing attribution to track lead sources, conversion rates, and customer lifetime value.", "timeline": "Q2 2026" },
+        { "priority": "medium", "title": "Establish content calendar", "description": "Build a consistent publishing cadence with blog posts, case studies, and social media content aligned to buyer journey stages.", "timeline": "Q3 2026" }
+      ],
+      "rating": "Needs Attention"
+    },
+    {
+      "name": "Systems",
+      "currentState": [
+        "Acme Corp runs a modern technology stack with cloud-based infrastructure. Core business applications are well-integrated and the IT team maintains strong security practices.",
+        "Data management is centralized and backup procedures are documented and tested regularly."
+      ],
+      "findings": [
+        { "type": "strength", "lead": "Cloud infrastructure is well-architected.", "detail": "AWS deployment with proper staging environments, automated backups, and 99.9% uptime over the past year." },
+        { "type": "strength", "lead": "Security posture is above average.", "detail": "Multi-factor authentication, regular penetration testing, and documented incident response procedures." },
+        { "type": "opportunity", "lead": "Automation potential in reporting.", "detail": "Manual reporting processes consume approximately 15 hours per week that could be automated with existing tools." }
+      ],
+      "recommendations": [
+        { "priority": "medium", "title": "Automate recurring reports", "description": "Build automated dashboards and scheduled reports to eliminate manual data compilation and reduce error rates.", "timeline": "Q3 2026" },
+        { "priority": "standard", "title": "Evaluate AI integration opportunities", "description": "Assess areas where AI tools could enhance productivity, particularly in customer service and data analysis workflows.", "timeline": "Q4 2026" }
+      ],
+      "rating": "Strong"
+    },
+    {
+      "name": "Operations",
+      "currentState": [
+        "Day-to-day operations run smoothly but rely heavily on institutional knowledge rather than documented processes. Project management practices vary by team.",
+        "Financial operations are handled competently but lack forward-looking analytics and forecasting capabilities."
+      ],
+      "findings": [
+        { "type": "strength", "lead": "Client delivery is consistently on time.", "detail": "95% of projects delivered within scope and timeline over the past 12 months." },
+        { "type": "gap", "lead": "Standard operating procedures are undocumented.", "detail": "Critical processes exist only in team members' heads, creating key-person dependency and continuity risk." },
+        { "type": "gap", "lead": "No standardized project management methodology.", "detail": "Teams use different tools and approaches, making cross-team collaboration and resource planning difficult." },
+        { "type": "opportunity", "lead": "Financial forecasting could drive better decisions.", "detail": "Historical data exists but isn't being leveraged for predictive modeling or scenario planning." }
+      ],
+      "recommendations": [
+        { "priority": "high", "title": "Document core SOPs", "description": "Identify and document the top 20 critical processes with step-by-step procedures, ownership, and review cycles.", "timeline": "Q2-Q3 2026" },
+        { "priority": "medium", "title": "Standardize project management tooling", "description": "Select and deploy a unified project management platform with consistent workflows, templates, and reporting across all teams.", "timeline": "Q3 2026" },
+        { "priority": "medium", "title": "Build financial forecasting model", "description": "Develop a rolling 12-month financial forecast using historical data to support strategic decision-making.", "timeline": "Q3-Q4 2026" }
+      ],
+      "rating": "Moderate"
+    }
+  ],
+  "priorityActions": [
+    {
+      "rank": 1,
+      "title": "Launch Digital Marketing Infrastructure",
+      "pillarTag": "Marketing",
+      "rationale": "The absence of digital marketing strategy and lead tracking represents the largest growth bottleneck. Competitors' weak digital presence creates a time-sensitive first-mover advantage.",
+      "timeline": "Q2 2026"
+    },
+    {
+      "rank": 2,
+      "title": "Document Critical SOPs",
+      "pillarTag": "Operations",
+      "rationale": "Undocumented processes create unacceptable key-person dependency risk. This foundational work also enables future operational scaling and team onboarding efficiency.",
+      "timeline": "Q2-Q3 2026"
+    },
+    {
+      "rank": 3,
+      "title": "Implement Structured Onboarding",
+      "pillarTag": "Organization",
+      "rationale": "With growth planned, a formal onboarding program will protect the strong culture and retention rates while ensuring new hires reach productivity faster.",
+      "timeline": "Q2 2026"
+    }
+  ],
+  "nextSteps": {
+    "body": "Based on the findings of this Rune Rubric Assessment, we recommend a phased engagement approach to address the identified priorities while maintaining business continuity.",
+    "steps": [
+      "Schedule a follow-up strategy session to review findings and align on priorities (Week 1-2)",
+      "Begin Phase 1 implementation: Digital marketing strategy development and SOP documentation (Q2 2026)",
+      "Launch Phase 2: Onboarding program, project management standardization, and reporting automation (Q3 2026)",
+      "Conduct 90-day progress review and adjust roadmap based on results (Q3 2026)",
+      "Plan Phase 3: Leadership development, AI evaluation, and financial forecasting (Q4 2026)"
+    ]
+  }
+}

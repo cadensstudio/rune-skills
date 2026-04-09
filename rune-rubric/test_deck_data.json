@@ -1,0 +1,99 @@
+{
+  "company": {
+    "name": "Acme Corp"
+  },
+  "assessment": {
+    "date": "April 8, 2026",
+    "preparedFor": "John Doe, CEO"
+  },
+  "slides": [
+    {
+      "type": "pillar-summary",
+      "title": "Organization",
+      "pillarTag": "Organization",
+      "rating": "Strong",
+      "findings": [
+        { "type": "strength", "lead": "Executive alignment is exceptional." },
+        { "type": "strength", "lead": "Employee retention rate of 92%." },
+        { "type": "gap", "lead": "No formal onboarding program exists." },
+        { "type": "opportunity", "lead": "Leadership development pipeline is untapped." }
+      ],
+      "recommendation": {
+        "title": "Implement structured onboarding program",
+        "description": "Design a 90-day onboarding journey with clear milestones, buddy assignments, and feedback checkpoints.",
+        "timeline": "Q2 2026"
+      }
+    },
+    {
+      "type": "pillar-summary",
+      "title": "Marketing",
+      "pillarTag": "Marketing",
+      "rating": "Needs Attention",
+      "findings": [
+        { "type": "strength", "lead": "Strong local brand recognition." },
+        { "type": "gap", "lead": "No digital marketing strategy." },
+        { "type": "gap", "lead": "No lead tracking or attribution." },
+        { "type": "opportunity", "lead": "Competitor digital presence is weak." }
+      ],
+      "recommendation": {
+        "title": "Develop comprehensive digital marketing strategy",
+        "description": "Create a 12-month digital roadmap covering website redesign, SEO, content marketing, and paid acquisition.",
+        "timeline": "Q2 2026"
+      }
+    },
+    {
+      "type": "pillar-summary",
+      "title": "Systems",
+      "pillarTag": "Systems",
+      "rating": "Strong",
+      "findings": [
+        { "type": "strength", "lead": "Cloud infrastructure is well-architected." },
+        { "type": "strength", "lead": "Security posture is above average." },
+        { "type": "opportunity", "lead": "Automation potential in reporting." }
+      ],
+      "recommendation": {
+        "title": "Automate recurring reports",
+        "description": "Build automated dashboards and scheduled reports to eliminate manual data compilation.",
+        "timeline": "Q3 2026"
+      }
+    },
+    {
+      "type": "pillar-summary",
+      "title": "Operations",
+      "pillarTag": "Operations",
+      "rating": "Moderate",
+      "findings": [
+        { "type": "strength", "lead": "Client delivery is consistently on time." },
+        { "type": "gap", "lead": "Standard operating procedures are undocumented." },
+        { "type": "gap", "lead": "No standardized project management methodology." },
+        { "type": "opportunity", "lead": "Financial forecasting could drive better decisions." }
+      ],
+      "recommendation": {
+        "title": "Document core SOPs",
+        "description": "Identify and document the top 20 critical processes with step-by-step procedures and ownership.",
+        "timeline": "Q2-Q3 2026"
+      }
+    },
+    {
+      "type": "priority-actions",
+      "title": "Priority Actions",
+      "actions": [
+        { "rank": 1, "title": "Launch Digital Marketing Infrastructure", "pillarTag": "Marketing", "rationale": "Largest growth bottleneck with time-sensitive first-mover advantage.", "timeline": "Q2 2026" },
+        { "rank": 2, "title": "Document Critical SOPs", "pillarTag": "Operations", "rationale": "Eliminates key-person dependency risk and enables scaling.", "timeline": "Q2-Q3 2026" },
+        { "rank": 3, "title": "Implement Structured Onboarding", "pillarTag": "Organization", "rationale": "Protects culture and retention during growth phase.", "timeline": "Q2 2026" }
+      ]
+    },
+    {
+      "type": "next-steps",
+      "title": "Next Steps",
+      "subtitle": "Recommended engagement path",
+      "steps": [
+        "Schedule follow-up strategy session to align on priorities (Week 1-2)",
+        "Begin Phase 1: Digital marketing strategy + SOP documentation (Q2 2026)",
+        "Launch Phase 2: Onboarding, PM standardization, reporting automation (Q3 2026)",
+        "90-day progress review and roadmap adjustment (Q3 2026)",
+        "Phase 3: Leadership development, AI evaluation, financial forecasting (Q4 2026)"
+      ]
+    }
+  ]
+}
